@@ -1,0 +1,40 @@
+# ROS 2 / colcon build outputs, if building from this repository root
+/build/
+/install/
+/log/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Generated binaries and libraries
+*.o
+*.so
+*.a
+*.dll
+*.dylib
+*.exe
+
+# Python cache / packaging artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# ROS runtime logs and bags
+*.log
+*.bag
+*.db3
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
