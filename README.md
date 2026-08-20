@@ -46,7 +46,7 @@ This package is adapted for the local ROS2 integration workflow and refers to th
 
 | Project | Description |
 | --- | --- |
-| [XR-Robotics Profile](https://github.com/XR-Robotics/.github/blob/main/profile/README.md) | XR-Robotics project overview, ecosystem, and related repositories |
+| [XR-Robotics Home](https://github.com/XR-Robotics) | XR-Robotics project overview, ecosystem, and related repositories |
 | [XRoboToolkit-PC-Service](https://github.com/XR-Robotics/XRoboToolkit-PC-Service) | PC-side service and native SDK used by this ROS2 package |
 | [XRoboToolkit-Teleop-ROS](https://github.com/XR-Robotics/XRoboToolkit-Teleop-ROS) | Official ROS teleoperation reference implementation |
 | [XRoboToolkit-PC-Service-Pybind](https://github.com/XR-Robotics/XRoboToolkit-PC-Service-Pybind) | Python binding for the PC Service SDK; use this if Python integration is required |
@@ -549,7 +549,7 @@ You can also use `rviz2` and add a `TF` display.
 
 | 项目 | 说明 |
 | --- | --- |
-| [XR-Robotics Profile](https://github.com/XR-Robotics/.github/blob/main/profile/README.md) | XR-Robotics 项目概览、生态和相关仓库 |
+| [XR-Robotics Home](https://github.com/XR-Robotics) | XR-Robotics 项目概览、生态和相关仓库 |
 | [XRoboToolkit-PC-Service](https://github.com/XR-Robotics/XRoboToolkit-PC-Service) | PC 端服务和原生 SDK，本 ROS2 包依赖该服务与 SDK |
 | [XRoboToolkit-Teleop-ROS](https://github.com/XR-Robotics/XRoboToolkit-Teleop-ROS) | 官方 ROS 遥操作参考实现 |
 | [XRoboToolkit-PC-Service-Pybind](https://github.com/XR-Robotics/XRoboToolkit-PC-Service-Pybind) | PC Service SDK 的 Python 绑定；如需要 Python 接入可参考该仓库 |
